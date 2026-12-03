@@ -34,7 +34,7 @@ fn part_1(input: &str) -> i32 {
 }
 
 fn main() {
-    let text_file_string = read_to_string("./day_01/input.txt").expect("It was supposed to work");
+    let text_file_string = read_to_string("./day_02/input.txt").expect("It was supposed to work");
     let sample_input = text_file_string.trim();
     let part_1_result = part_1(sample_input);
     println!("WHAT IS part_1_result?? {part_1_result}");
